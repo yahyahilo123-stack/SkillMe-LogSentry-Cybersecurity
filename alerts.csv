@@ -1,2 +1,2 @@
 time,ip,user,count,rule_name
-Dec 30 10:15:22,192.168.1.50,admin,5,repeated_failed_logins
+2026-12-30T10:15:22,192.168.1.50,admin;guest;test,5,brute_force_by_ip
